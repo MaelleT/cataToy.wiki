@@ -6,4 +6,4 @@ Installation de [git](https://git-scm.com/download/linux).
 
 Lancement de WebStorm > Empty Project.
 
-Ouvrir une console dans le répertoire du projet : npm init
+Ouvrir une console dans le répertoire du projet : npm init -> **commit 1**
